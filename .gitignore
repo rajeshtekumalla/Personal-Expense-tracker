@@ -1,0 +1,17 @@
+# Compiled output
+out/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Data files (optional - remove this block if you want to track data)
+data/
+reports/
+exports/
+
+# OS files
+.DS_Store
+Thumbs.db
