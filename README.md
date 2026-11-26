@@ -113,46 +113,25 @@ The application uses local file-based storage to manage expense records and gene
 Core Java Project
 GitHub: @rajeshtekumalla
 
-Search and Filtering
+## Search and Filtering
 
 The application supports searching and filtering expense records using multiple criteria:
 
-Case-insensitive text search across categories and descriptions.
+1. Case-insensitive text search across categories and descriptions.
+2. Date-based filtering using start and end dates.
+3. Minimum and maximum expense amount filters.
+4. Combined filtering using multiple conditions.
+5. Validation of invalid date and amount ranges.
+6. Display of matching transactions and their total amount.
 
-Date-based filtering using start and end dates.
-
-Minimum and maximum expense amount filters.
-
-Combined filtering using multiple conditions.
-
-Validation of invalid date and amount ranges.
-
-Display of matching transactions and their total amount.
-
-Running Tests
+## Running Tests
 
 The project includes dependency-free checks for expense searching and filtering.
 
-From the project root, run:
+* From the project root, run:
 
-javac -d out *.java tests/ExpenseSearchTest.java
+  "javac -d out *.java tests/ExpenseSearchTest.java"
 
-Then execute:
+* Then execute:
 
-java -ea -cp out com.expensetracker.ExpenseSearchTest
-
-Project Development
-
-This project is being actively developed with a focus on improving:
-
-Code quality and maintainability.
-
-Object-oriented design and architecture.
-
-Expense management functionality.
-
-Data validation and exception handling.
-
-Database integration using JDBC and MySQL.
-
-Backend development using Spring Boot.
+  "java -ea -cp out com.expensetracker.ExpenseSearchTest"
