@@ -55,9 +55,9 @@ public class Main {
         System.out.println("""
                 
                 ╔══════════════════════════════════════════════════════╗
-                ║         PERSONAL EXPENSE TRACKER  v3.0              ║
-                ║         Core Java Internship — Week 03               ║
-                ║         Kalidharan K K M                             ║
+                ║         PERSONAL EXPENSE TRACKER  v3.0               ║
+                ║         Core Java First Project — Week 03            ║
+                ║         Rajesh Tekumalla                             ║
                 ╚══════════════════════════════════════════════════════╝
                 """);
     }

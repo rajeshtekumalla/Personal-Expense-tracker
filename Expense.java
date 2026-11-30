@@ -5,7 +5,8 @@ import java.time.LocalDate;
 /**
  * Represents a single expense entry.
  */
-public class Expense {
+public class
+Expense {
 
     private int id;
     private LocalDate date;
