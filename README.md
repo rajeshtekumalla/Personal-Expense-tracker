@@ -109,7 +109,7 @@ The application uses local file-based storage to manage expense records and gene
 
 ## 👤 Author & Maintainer
 
-**Rajesh Tekumalla**  
+**Rajesh Tekumalla**   
 Core Java Project
 GitHub: @rajeshtekumalla
 
